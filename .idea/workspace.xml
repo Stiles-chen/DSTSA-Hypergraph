@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/PycharmProjects/PycharmProjects/DSTSA-GCN" value="3An6Pb7nyDqyRhTdOGKmawVUkkl" />
+      <entry key="_D:/PycharmProjects/PycharmProjects/DSTSA-HyperGraph" value="3AtMNtrv123ixWAd4rwFUXvPBil" />
+      <entry key="_D:/Users/13599/PycharmProjects/DSTSA-GCN" value="39cQQuhAc8FVhVfaztP3O32nuMz" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="336" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="39cQQuhAc8FVhVfaztP3O32nuMz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/PycharmProjects/PycharmProjects/DSTSA-HyperGraph&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Users\13599\PycharmProjects\DSTSA-GCN\feeders" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.31033.139" />
+        <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="" />
+      <created>1770992866878</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770992866878</updated>
+      <workItem from="1770992867907" duration="1070000" />
+      <workItem from="1771040197544" duration="2556000" />
+      <workItem from="1771043503437" duration="11000" />
+      <workItem from="1771043526766" duration="1209000" />
+      <workItem from="1771058058052" duration="13000" />
+      <workItem from="1771066922918" duration="5026000" />
+      <workItem from="1771121717029" duration="2362000" />
+      <workItem from="1771156720462" duration="631000" />
+      <workItem from="1771819246895" duration="48000" />
+      <workItem from="1771819357763" duration="1110000" />
+      <workItem from="1772511317683" duration="151000" />
+      <workItem from="1772544338009" duration="1462000" />
+      <workItem from="1772546037959" duration="560000" />
+      <workItem from="1773215965934" duration="2552000" />
+      <workItem from="1773223071992" duration="1008000" />
+      <workItem from="1773294410836" duration="4197000" />
+      <workItem from="1773379742276" duration="684000" />
+      <workItem from="1773399269829" duration="4128000" />
+      <workItem from="1773407378299" duration="112000" />
+      <workItem from="1773635541807" duration="6309000" />
+      <workItem from="1774254119683" duration="4990000" />
+      <workItem from="1774339491696" duration="145000" />
+      <workItem from="1774339694507" duration="421000" />
+      <workItem from="1774340152637" duration="4351000" />
+      <workItem from="1774344556213" duration="5941000" />
+      <workItem from="1774502289206" duration="3799000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/model/criss_stgcn_v3_info.py</url>
+          <line>715</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
