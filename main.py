@@ -535,8 +535,16 @@ class Processor():
 
 
             # backward
+            # backward
             self.optimizer.zero_grad()
             scaler.scale(loss).backward()
+
+            # 【新增1】先将梯度取消缩放，这是使用 AMP 时进行梯度裁剪的必须步骤
+            scaler.unscale_(self.optimizer)
+
+            # 【新增2】应用梯度裁剪，限制最大梯度范数为 2.0 (你可以根据情况调整为 1.0 - 5.0)
+            torch.nn.utils.clip_grad_norm_(self.model.parameters(), max_norm=2.0)
+
             scaler.step(self.optimizer)
             scaler.update()
 
