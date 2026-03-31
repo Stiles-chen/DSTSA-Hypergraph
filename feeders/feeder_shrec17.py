@@ -95,10 +95,7 @@ class Feeder(Dataset):
         if 'bone' in self.data_path:
             data_bone = np.zeros_like(data)  # T N C
             for bone_idx in range(20):
-                data_bone[:, self.bone[bone_idx][0] - 1, :] = data[:, self.bone[bone_idx][0] - 1, :] - data[:,
-                                                                                                       self.bone[
-                                                                                                           bone_idx][
-                                                                                                           1] - 1, :]
+                data_bone[:, self.bone[bone_idx][0] - 1, :] = data[:, self.bone[bone_idx][0] - 1, :] - data[:, self.bone[bone_idx][1] - 1, :]
             data = data_bone
 
         if 'motion' in self.data_path:

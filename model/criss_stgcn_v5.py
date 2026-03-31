@@ -480,6 +480,21 @@ class criss_ctrgcn(nn.Module):
             n, self.num_subsets, self.mid_channels, -1, v
         )  # todo: share weights
 
+        if self.ctr is not None:
+            diff = x1.unsqueeze(-1) - x2.unsqueeze(-2)  # gat 的方法  n k d t v v
+            ada_graph = getattr(self, self.ctr_act)(diff)  # softmax
+            if self.subset_wise:
+                ada_graph = torch.einsum("nkctuv,k->nkctuv", ada_graph, self.alpha)
+            else:
+                ada_graph = ada_graph * self.alpha[0]
+            # 这里将自适应图与融合了超图信息的 A0 相加，得到 6维的 A
+            A = ada_graph + A0
+        elif self.ada is not None:
+            # 防御性编程：如果你以后启用 ada 而不是 ctr，保证 A 也能更新
+            pass
+        else:
+            A = A0
+
         if self.ctr is not None or self.ada is not None:
             assert len(A.shape) == 6  # n k c t v v
             # * C, T can be 1
