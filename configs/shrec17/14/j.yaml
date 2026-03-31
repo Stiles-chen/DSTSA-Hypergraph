@@ -1,4 +1,4 @@
-work_dir: ./work_dir/shrec14/criss_stgcnv3/adj_j_12_rand_info #
+work_dir: ./work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info #
 
 # feeder
 feeder: feeders.feeder_shrec17.Feeder
@@ -24,7 +24,7 @@ test_feeder_args:
 
 # model
 #model: model.criss_stgcn_v2.Model   # 非info 配合main2.py
-model: model.criss_stgcn_v3_info.Model   # info 配合 main3.py
+model: model.criss_stgcn_v5.Model   # info 配合 main3.py
 model_args:
   graph_cfg:
 #    layout: "nturgb+d"

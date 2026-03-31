@@ -5,9 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新">
+      <change beforePath="$PROJECT_DIR$/.idea/DSTSA-HyperGraph.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DSTSA-HyperGraph.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graph/shrec17.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/shrec17.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mainv4.py" beforeDir="false" afterPath="$PROJECT_DIR$/mainv4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/model/criss_stgcn_v5.py" beforeDir="false" afterPath="$PROJECT_DIR$/model/criss_stgcn_v5.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +23,17 @@
       <entry key="_D:/Users/13599/PycharmProjects/DSTSA-GCN" value="39cQQuhAc8FVhVfaztP3O32nuMz" />
     </persistenceIdMap>
   </component>
+  <component name="CopilotUserSelectedChatMode">
+    <option name="chatModeId" value="Agent" />
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="chat-panel" value="GPT-5.1-Codex-Max" />
+      <entry key="agent-panel" value="GPT-5.1-Codex-Max" />
+    </selectedModels>
+  </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="341" />
+    <option name="cachedIndexableFilesCount" value="343" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -139,6 +150,7 @@
       <workItem from="1774517446835" duration="1202000" />
       <workItem from="1774585079172" duration="2221000" />
       <workItem from="1774863682931" duration="5234000" />
+      <workItem from="1774929167149" duration="4820000" />
     </task>
     <task id="LOCAL-00001" summary="更新">
       <option name="closed" value="true" />
@@ -180,7 +192,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774869133307</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="更新">
+      <option name="closed" value="true" />
+      <created>1774929437440</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1774929437440</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

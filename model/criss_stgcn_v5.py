@@ -434,7 +434,7 @@ class criss_ctrgcn(nn.Module):
         # 定义一个可学习参数，控制高阶拓扑信息的注入比例
         self.gamma = nn.Parameter(torch.tensor(0.01))
 
-def forward(self, x, A=None, A_hyper=None):
+    def forward(self, x, A=None, A_hyper=None):
         """Defines the computation performed at every call."""
         n, c, t, v = x.shape
         x0 = x
