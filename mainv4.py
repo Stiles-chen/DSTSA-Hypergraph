@@ -482,7 +482,7 @@ class Processor():
         process = tqdm(loader, ncols=40)
 
         # mix_precision is slower for this model!!!
-        use_amp = True
+        use_amp = False
         scaler = torch.cuda.amp.GradScaler(enabled=use_amp)
         # torch.autograd.set_detect_anomaly(True)
 
