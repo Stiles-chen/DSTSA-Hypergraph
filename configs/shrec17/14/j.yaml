@@ -45,6 +45,7 @@ model_args:
   num_person: 1
   pretrained: None
   dropout: 0.0
+  hyper_gamma: 0.05   # or 0.1 for more hypergraph influence
 
 
 #optim
