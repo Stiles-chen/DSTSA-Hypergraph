@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新">
-      <change afterPath="$PROJECT_DIR$/model/criss_stgcn_v6.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" afterDir="false" />
-    </list>
+    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,7 +27,7 @@
     </selectedModels>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="349" />
+    <option name="cachedIndexableFilesCount" value="350" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -151,6 +147,7 @@
       <workItem from="1774929167149" duration="7585000" />
       <workItem from="1774946030245" duration="39000" />
       <workItem from="1774950453184" duration="822000" />
+      <workItem from="1775011492633" duration="623000" />
     </task>
     <task id="LOCAL-00001" summary="更新">
       <option name="closed" value="true" />
