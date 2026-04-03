@@ -72,7 +72,7 @@ def load_labels(dataset, idx=1):
             data_info = pickle.load(f)
             labels = [int(info['label']) - 1 for info in data_info]
     elif 'shrec' in dataset:
-        with open('E:/DataSets/SHREC2017/shrec17_jsons/test_samples.json') as f:
+        with open('../data/shrec/shrec17_jsons/test_samples.json') as f:
             data_info = json.load(f)
             if '14' in dataset:
                 labels = [int(info['label_14']) - 1 for info in data_info]

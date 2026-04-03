@@ -6,8 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/14 v5.txt" beforeDir="false" afterPath="$PROJECT_DIR$/14 v5.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mainv5.py" beforeDir="false" afterPath="$PROJECT_DIR$/mainv5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/bm.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/bm.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/bone.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/bone.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/j.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/shrec17/14/jm.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/14/jm.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ensemble.py" beforeDir="false" afterPath="$PROJECT_DIR$/ensemble.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -155,7 +158,9 @@
       <workItem from="1775024729334" duration="750000" />
       <workItem from="1775094104654" duration="1835000" />
       <workItem from="1775108661552" duration="1249000" />
-      <workItem from="1775181056576" duration="106000" />
+      <workItem from="1775181056576" duration="228000" />
+      <workItem from="1775208706882" duration="74000" />
+      <workItem from="1775210992144" duration="913000" />
     </task>
     <task id="LOCAL-00001" summary="更新">
       <option name="closed" value="true" />
@@ -229,7 +234,15 @@
       <option name="project" value="LOCAL" />
       <updated>1775024788004</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="更新">
+      <option name="closed" value="true" />
+      <created>1775181238326</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1775181238326</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
