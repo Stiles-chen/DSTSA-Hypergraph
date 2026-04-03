@@ -254,7 +254,11 @@ def get_parser():
         default=0.1,
         help='decay rate for learning rate')
     parser.add_argument('--warm_up_epoch', type=int, default=0)
-
+    parser.add_argument(
+        '--label_smoothing',
+        type=float,
+        default=0.0,
+        help='label smoothing value for CrossEntropyLoss')
     return parser
 
 
@@ -352,7 +356,7 @@ class Processor():
         print(Model)
         self.model = Model(**self.arg.model_args)
         print(self.model)
-        self.loss = nn.CrossEntropyLoss().cuda(output_device)
+        self.loss = nn.CrossEntropyLoss(label_smoothing=self.arg.label_smoothing).cuda(output_device)
 
         if self.arg.weights:
             self.global_step = int(self.arg.weights[:-3].split('-')[-1])
