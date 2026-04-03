@@ -127,40 +127,40 @@ def main():
     # Load predictions
     if 'dhg' in args.dataset:
         if '14' in args.dataset:
-            jdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv2/joint'
-            bdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv2/bone'
-            jmdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv2/jmotion'
-            bmdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv2/bmotion'
+            jdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv5/joint'
+            bdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv5/bone'
+            jmdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv5/jmotion'
+            bmdir = f'work_dir/dgh14_{args.idx}/criss_stgcnv5/bmotion'
         if '28' in args.dataset:
-            jdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv2/joint'
-            bdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv2/bone'
-            jmdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv2/jmotion'
-            bmdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv2/bmotion'
+            jdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv5/joint'
+            bdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv5/bone'
+            jmdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv5/jmotion'
+            bmdir = f'work_dir/dgh28_{args.idx}/criss_stgcnv5/bmotion'
         r1 = load_predictions(jdir)
         r2 = load_predictions(bdir)
         r3 = load_predictions(jmdir)
         r4 = load_predictions(bmdir)
     elif 'shrec' in args.dataset:
         if '14' in args.dataset:
-            jdir = f'work_dir/shrec14/criss_stgcnv2/rand_head12'
-            bdir = f'work_dir/shrec14/criss_stgcnv2/adj_bone12_rand'
-            jmdir = f'work_dir/shrec14/criss_stgcnv2/adj_jm12_rand'
-            bmdir = f'work_dir/shrec14/criss_stgcnv2/adj_bonemotion_head12_rand'
+            jdir = f'work_dir/shrec14/criss_stgcnv5/rand_head12'
+            bdir = f'work_dir/shrec14/criss_stgcnv5/adj_bone12_rand'
+            jmdir = f'work_dir/shrec14/criss_stgcnv5/adj_jm12_rand'
+            bmdir = f'work_dir/shrec14/criss_stgcnv5/adj_bonemotion_head12_rand'
             if "info" in args.dataset:
-                jdir = f'work_dir/shrec14/criss_stgcnv2/adj_j_12_rand_info'
-                bdir = f'work_dir/shrec14/criss_stgcnv2/adj_bone12_rand_info'
-                jmdir = f'work_dir/shrec14/criss_stgcnv2/adj_jm12_rand_info'
-                bmdir = f'work_dir/shrec14/criss_stgcnv2/adj_bonemotion12_rand_info'
+                jdir = f'work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info'
+                bdir = f'work_dir/shrec14/criss_stgcnv5/adj_bone12_rand_info'
+                jmdir = f'work_dir/shrec14/criss_stgcnv5/adj_jm12_rand_info'
+                bmdir = f'work_dir/shrec14/criss_stgcnv5/adj_bonemotion12_rand_info'
         if '28' in args.dataset:
-            jdir = f'work_dir/shrec28/criss_stgcnv2/filter8'
-            bdir = f'work_dir/shrec28/criss_stgcnv2/bone'
-            jmdir = f'work_dir/shrec28/criss_stgcnv2/motion'
-            bmdir = f'work_dir/shrec28/criss_stgcnv2/bone_motion'
+            jdir = f'work_dir/shrec28/criss_stgcnv5/filter8'
+            bdir = f'work_dir/shrec28/criss_stgcnv5/bone'
+            jmdir = f'work_dir/shrec28/criss_stgcnv5/motion'
+            bmdir = f'work_dir/shrec28/criss_stgcnv5/bone_motion'
             if 'info' in args.dataset:
-                jdir = f'work_dir/shrec28/criss_stgcnv2/filter8_sp_info'
-                bdir = f'work_dir/shrec28/criss_stgcnv2/bone_info'
-                jmdir = f'work_dir/shrec28/criss_stgcnv2/motion_info'
-                bmdir = f'work_dir/shrec28/criss_stgcnv2/bone_motion_info'
+                jdir = f'work_dir/shrec28/criss_stgcnv5/filter8_sp_info'
+                bdir = f'work_dir/shrec28/criss_stgcnv5/bone_info'
+                jmdir = f'work_dir/shrec28/criss_stgcnv5/motion_info'
+                bmdir = f'work_dir/shrec28/criss_stgcnv5/bone_motion_info'
 
         r1 = load_predictions(jdir)
         r2 = load_predictions(bdir)
