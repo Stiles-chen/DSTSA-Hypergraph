@@ -92,7 +92,7 @@ def load_labels(dataset, idx=1):
     return labels
 
 
-def load_predictions(dir_path, filename='epoch1_test_score.pkl'):
+def load_predictions(dir_path, filename='final_test_score.pkl'):
     """加载预测分数"""
     with open(os.path.join(dir_path, filename), 'rb') as f:
         return list(pickle.load(f).items())
@@ -142,15 +142,10 @@ def main():
         r4 = load_predictions(bmdir)
     elif 'shrec' in args.dataset:
         if '14' in args.dataset:
-            jdir = f'work_dir/shrec14/criss_stgcnv5/rand_head12'
-            bdir = f'work_dir/shrec14/criss_stgcnv5/adj_bone12_rand'
-            jmdir = f'work_dir/shrec14/criss_stgcnv5/adj_jm12_rand'
-            bmdir = f'work_dir/shrec14/criss_stgcnv5/adj_bonemotion_head12_rand'
-            if "info" in args.dataset:
-                jdir = f'work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info'
-                bdir = f'work_dir/shrec14/criss_stgcnv5/adj_bone12_rand_info'
-                jmdir = f'work_dir/shrec14/criss_stgcnv5/adj_jm12_rand_info'
-                bmdir = f'work_dir/shrec14/criss_stgcnv5/adj_bonemotion12_rand_info'
+            jdir = f'work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info'
+            bdir = f'work_dir/shrec14/criss_stgcnv5/adj_bone12_rand_info'
+            jmdir = f'work_dir/shrec14/criss_stgcnv5/adj_jm12_rand_info'
+            bmdir = f'work_dir/shrec14/criss_stgcnv5/adj_bonemotion12_rand_info'
         if '28' in args.dataset:
             jdir = f'work_dir/shrec28/criss_stgcnv5/filter8'
             bdir = f'work_dir/shrec28/criss_stgcnv5/bone'

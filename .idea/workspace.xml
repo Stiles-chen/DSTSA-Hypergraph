@@ -4,12 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="修改yaml">
-      <change beforePath="$PROJECT_DIR$/configs/shrec17/28/bmotion.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/28/bmotion.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/configs/shrec17/28/bone.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/28/bone.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/configs/shrec17/28/j.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/28/j.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/configs/shrec17/28/motion.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/configs/shrec17/28/motion.yaml" afterDir="false" />
+    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新ensemble">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ensemble.py" beforeDir="false" afterPath="$PROJECT_DIR$/ensemble.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mainv5.py" beforeDir="false" afterPath="$PROJECT_DIR$/mainv5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/config.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/criss_stgcn_v5.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/log.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/runs/train/events.out.tfevents.1774934598.困" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/runs/val/events.out.tfevents.1774934598.困" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -159,7 +162,8 @@
       <workItem from="1775108661552" duration="1249000" />
       <workItem from="1775181056576" duration="228000" />
       <workItem from="1775208706882" duration="74000" />
-      <workItem from="1775210992144" duration="1228000" />
+      <workItem from="1775210992144" duration="1451000" />
+      <workItem from="1775356811395" duration="6281000" />
     </task>
     <task id="LOCAL-00001" summary="更新">
       <option name="closed" value="true" />
@@ -249,7 +253,15 @@
       <option name="project" value="LOCAL" />
       <updated>1775211932087</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="更新ensemble">
+      <option name="closed" value="true" />
+      <created>1775212252296</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1775212252296</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -258,7 +270,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="更新" />
     <MESSAGE value="修改yaml" />
-    <option name="LAST_COMMIT_MESSAGE" value="修改yaml" />
+    <MESSAGE value="更新ensemble" />
+    <option name="LAST_COMMIT_MESSAGE" value="更新ensemble" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
