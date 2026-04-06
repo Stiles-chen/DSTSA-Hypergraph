@@ -4,15 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新ensemble">
+    <list default="true" id="283c30a6-b1fd-4bb3-b854-87f576490e23" name="更改" comment="更新">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ensemble.py" beforeDir="false" afterPath="$PROJECT_DIR$/ensemble.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mainv5.py" beforeDir="false" afterPath="$PROJECT_DIR$/mainv5.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/config.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/criss_stgcn_v5.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/log.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/runs/train/events.out.tfevents.1774934598.困" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/work_dir/shrec14/criss_stgcnv5/adj_j_12_rand_info/runs/val/events.out.tfevents.1774934598.困" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,7 +29,7 @@
     </selectedModels>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="351" />
+    <option name="cachedIndexableFilesCount" value="346" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -164,6 +157,8 @@
       <workItem from="1775208706882" duration="74000" />
       <workItem from="1775210992144" duration="1451000" />
       <workItem from="1775356811395" duration="6281000" />
+      <workItem from="1775392409420" duration="122000" />
+      <workItem from="1775393747349" duration="240000" />
     </task>
     <task id="LOCAL-00001" summary="更新">
       <option name="closed" value="true" />
@@ -261,11 +256,30 @@
       <option name="project" value="LOCAL" />
       <updated>1775212252296</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="更新ensemble">
+      <option name="closed" value="true" />
+      <created>1775392449162</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1775392449162</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="更新" />
